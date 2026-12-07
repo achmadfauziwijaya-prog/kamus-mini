@@ -1,6 +1,6 @@
 # Kamus Mini (Inggris → Indonesia)
 
-Tugas Mata Kuliah **Struktur Data** – Topik *HashMap*
+Tugas **Struktur Data** – Topik *HashMap*
 
 ## Anggota Kelompok
 
