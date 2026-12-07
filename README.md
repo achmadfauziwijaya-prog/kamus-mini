@@ -1,7 +1,6 @@
 # Kamus Mini (Inggris → Indonesia)
 
 Tugas Mata Kuliah **Struktur Data** – Topik *HashMap*
-Program Studi Informatika, Fakultas Teknik, Universitas Muhammadiyah Malang
 
 ## Anggota Kelompok
 
